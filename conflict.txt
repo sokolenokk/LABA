@@ -1,1 +1,2 @@
-main conflict конфликта не будет
+будущий conflict
+
